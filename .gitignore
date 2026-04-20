@@ -1,0 +1,6 @@
+# Ignore large files
+archive.zip
+data/youtube_comments_cleaned.csv
+data/*.csv
+__pycache__/
+*.pyc
